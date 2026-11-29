@@ -160,7 +160,7 @@ philosophy: "Build. Learn. Improve. Repeat."
   <br/>
 
   <!-- Contribution Activity Graph -->
-  <img width="82%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusharprajapat&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&border_color=30363D&radius=12&custom_title=Contribution%20Activity" alt="GitHub Activity Graph"/>
+<img width="82%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=tusharprajapat&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&border_color=30363D&radius=12&custom_title=Contribution%20Activity" alt="GitHub Activity Graph"/>
 
 </div>
 
