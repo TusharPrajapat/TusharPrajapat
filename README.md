@@ -142,18 +142,25 @@ philosophy: "Build. Learn. Improve. Repeat."
 
 ---
 
-
-## 📊 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=tusharprajapat&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" />
+  <!-- GitHub Statistics -->
+  <img width="40%" src="https://github-readme-stats.vercel.app/api?username=tusharprajapat&show_icons=true&hide=stars,issues,contribs&hide_rank=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF&border_color=30363D&border_radius=12" alt="GitHub Stats"/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharprajapat&layout=compact&theme=transparent&hide_border=true" />
+  <!-- Most Used Languages -->
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tusharprajapat&layout=compact&langs_count=6&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&border_color=30363D&border_radius=12" alt="Top Languages"/>
 
-<br/>
+  <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=tusharprajapat&theme=transparent&hide_border=true" />
+  <!-- GitHub Streak -->
+  <img width="60%" src="https://streak-stats.demolab.com?user=tusharprajapat&theme=github-dark-blue&background=0D1117&border=30363D&stroke=30363D&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&border_radius=12" alt="GitHub Streak"/>
+
+  <br/>
+
+  <!-- Contribution Activity Graph -->
+  <img width="82%" src="https://github-readme-activity-graph.vercel.app/graph?username=tusharprajapat&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&area_color=58A6FF&border_color=30363D&radius=12&custom_title=Contribution%20Activity" alt="GitHub Activity Graph"/>
 
 </div>
 
